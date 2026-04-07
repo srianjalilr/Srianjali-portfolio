@@ -26,5 +26,5 @@
 ---
 
 ## 📫 Contact
-- Email: yourmail@gmail.com
-- LinkedIn: your link
+- Email: srianjalilr@gmail.com
+- LinkedIn: www.linkedin.com/in/sri-anjalilr
